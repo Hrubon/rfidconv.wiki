@@ -1,4 +1,4 @@
-Welcome to the rfidconv wiki!
+# Welcome to the rfidconv wiki!
 
 Rfidconv is simple C utility, that converts between several RFID formats - final RFID representations, that are stored in DBs of some third party apps. We now support only few apps (RFID format is determined by the app), that are mostly origin from Czech production and which we are using in high school envirnoment. These apps including: user print management (SafeQ by YSoft) software, dinning room evidence (ProVIS by VIS Plzeň) and student attendance software (Alpus by TOMST).
 
@@ -10,7 +10,7 @@ Usage: RfidConv.exe <src format> <dst format> <rfid> [default cust_id (byte in h
 
 Supported formats are:
 
-*safeq
-*provis
-*alpus
-*alpusdec (dst only)
+* safeq
+* provis
+* alpus
+* alpusdec (dst only)

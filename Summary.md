@@ -10,7 +10,7 @@ Usage: RfidConv.exe <src format> <dst format> <rfid> [default cust_id (byte in h
 
 Supported formats are:
 
-safeq
-provis
-alpus
-alpusdec (dst only)
+*safeq
+*provis
+*alpus
+*alpusdec (dst only)

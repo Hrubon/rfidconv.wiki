@@ -6,7 +6,7 @@ The program is simple as possible for end user who is mostly expected to be syst
 
 The real format of RFID is described by concrete app and is most evidently seen in the DB of that system. There is also some detailed description of the formats, but is available in Czech language [here](http://wiki.gymlit.cz/rfid).
 
-Usage: RfidConv.exe <src format> <dst format> <rfid> [default cust_id (byte in hex)]
+`Usage: RfidConv.exe <src format> <dst format> <rfid> [default cust_id (byte in hex)]`
 
 Supported formats are:
 

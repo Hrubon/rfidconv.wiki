@@ -4,7 +4,7 @@ Rfidconv is simple C utility, that converts between several RFID formats - final
 
 The program is simple as possible for end user who is mostly expected to be system administrator of environment where this utility can help to improve administration of theese systems. The utility can be invoked for example from a batch script in process of adding user to the environment etc.
 
-The real format of RFID is described by concrete app and is most evidently seen in the DB of that system. There is also some detailed description of the formats, but is available in Czech language [here](http://wiki.gymlit.cz/rfid).
+The real format of RFID is described by concrete app and is most evidently seen in the DB of that system. There is also some detailed description of the formats, but is available only in Czech language [here](http://wiki.gymlit.cz/rfid).
 
 `Usage: RfidConv.exe <src format> <dst format> <rfid> [default cust_id (byte in hex)]`
 
